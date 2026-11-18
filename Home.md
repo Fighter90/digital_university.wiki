@@ -35,6 +35,14 @@
 
 ---
 
+## 📚 Руководства / Guides
+
+| RU | EN |
+|---|---|
+| [Руководство пользователя](https://github.com/Fighter90/digital_university/blob/main/docs/user-guide-ru.md) | [User guide](https://github.com/Fighter90/digital_university/blob/main/docs/user-guide-en.md) |
+| [Руководство администратора](https://github.com/Fighter90/digital_university/blob/main/docs/admin-guide-ru.md) | [Administrator guide](https://github.com/Fighter90/digital_university/blob/main/docs/admin-guide-en.md) |
+| [Сопроводительная документация](https://github.com/Fighter90/digital_university/blob/main/docs/accompanying-docs-ru.md) | [Accompanying docs](https://github.com/Fighter90/digital_university/blob/main/docs/accompanying-docs-en.md) |
+
 ## Быстрые факты / Quick facts
 
 | | |
